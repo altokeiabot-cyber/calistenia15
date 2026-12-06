@@ -1,0 +1,10 @@
+CALISTENIA 15 v0.6 — instalación
+
+1. Descomprimir el ZIP. El contenido (no el ZIP) debe quedar en la raíz de un sitio estático HTTPS, por ejemplo GitHub Pages.
+2. Abrir la dirección publicada en Safari de iPhone. Compartir > Agregar a pantalla de inicio.
+3. Abrir una vez con conexión. Después, probar modo avión y reabrir.
+4. Si una actualización no aparece, cerrar todas las ventanas de la app y volver a abrir con conexión. El service worker actualiza al cerrar las pestañas anteriores.
+
+No requiere Mac encendida ni suscripción. El historial permanece en el mismo navegador y origen; si cambia la dirección o se borran los datos del sitio, no se transfiere automáticamente. La pantalla activa depende del soporte del navegador. Si la app pasa a segundo plano, se pausa el entrenamiento.
+
+V0.6: controles de animación durante el ejercicio, pantalla de entrenamiento sin menú inferior, encuadre de ejercicios de piso, avisos sonoros de últimos 3 segundos y cambio de bloque, solicitud de bloqueo de pantalla mientras corre el reloj, pausa ante interrupciones. Conserva las tres rutinas, intensidad y el historial de v0.5. Las figuras siguen siendo esquemáticas, no modelos 3D ni asesoramiento profesional.
